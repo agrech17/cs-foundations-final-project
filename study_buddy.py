@@ -6,17 +6,29 @@ if __name__ == '__main__':
     questions = [
         'what is the largest organ of the human body?',
         'what is the fastest animal on earth?',
-        ''
+        'how many bones are in the adult human body?',
+        'what force pulls objects toward the center of the earth?',
+        'what are the only mammals capable of true flight?',
+        'what is the center of an atom called?',
     ]
 
     hints = [
         'it\'s important to use sunscreen!',
-        'this animal flies ...'
+        'this animal flies ...',
+        '2_6',
+
     ]
 
     answers = [
         'skin',
-        'hawk'
+        'hawk',
+        '206',
+        'axis'
+        'gravity',
+        'bats',
+        'nucleus',
+
+'
     ]
 
     i = 0
