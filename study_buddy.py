@@ -10,12 +10,23 @@ if __name__ == '__main__':
         'what force pulls objects toward the center of the earth?',
         'what are the only mammals capable of true flight?',
         'what is the center of an atom called?',
+        'what organ pumps blood through the human body?'
+        'what do you call animals that only eat plants?',
+        'what force slows down a rolling soccer ball?',
+        'what type of energy is stored in a battery?',
+        
     ]
 
     hints = [
         'it\'s important to use sunscreen!',
         'this animal flies ...',
         '2_6',
+        'down',
+        'cave',
+        'core',
+        'salad',
+        'rub',
+        'battery',
 
     ]
 
@@ -27,6 +38,10 @@ if __name__ == '__main__':
         'gravity',
         'bats',
         'nucleus',
+        'heart',
+        'herbivores',
+        'friction',
+        'chemical',
 
 '
     ]
