@@ -13,8 +13,7 @@ if __name__ == '__main__':
         'what organ pumps blood through the human body?'
         'what do you call animals that only eat plants?',
         'what force slows down a rolling soccer ball?',
-        'what type of energy is stored in a battery?',
-        
+        'what type of energy is stored in a battery?'
     ]
 
     hints = [
@@ -24,10 +23,10 @@ if __name__ == '__main__':
         'down',
         'cave',
         'core',
+        'ADDME',
         'salad',
         'rub',
-        'battery',
-
+        'battery'
     ]
 
     answers = [
@@ -41,9 +40,7 @@ if __name__ == '__main__':
         'heart',
         'herbivores',
         'friction',
-        'chemical',
-
-'
+        'chemical'
     ]
 
     i = 0
@@ -53,7 +50,7 @@ if __name__ == '__main__':
         if response.lower() != answers[i]:
             response = input(hints[i] + ' ')
 
-            if response.lower() == questions[i]:
+            if response.lower() == answers[i]:
                 print('correct!')
             else:
                 print('incorrect ...')
